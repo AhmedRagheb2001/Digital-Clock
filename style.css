@@ -11,15 +11,25 @@ body{
     justify-content :center;
     align-items : center;
     height : 100vh;
+    padding : 10px;
 }
 #clock{
-    font-size:6.8rem;
-    font-family:monospace;
+    font-size: clamp(2.5rem, 10vw, 6.8rem); /* responsive magic */
+    /* font-family:monospace; */
     font-weight : bold;
     text-align:center;
     color : hsl(0, 0%, 100%);
     backdrop-filter : blur(5px);
     width : 100%;
-    border-radius:50px;
+    max-width: 600px;
+    padding: 20px;
+    border-radius:20px;
     background-color : hsl(0, 0%, 100%,0.1);
+}
+/* Extra small devices */
+@media (max-width: 480px) {
+    #clock {
+        padding: 15px;
+        border-radius: 15px;
+    }
 }
